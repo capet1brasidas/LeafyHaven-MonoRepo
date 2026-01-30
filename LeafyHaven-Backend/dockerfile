@@ -1,0 +1,14 @@
+# ---- Build stage ----
+FROM gradle:8.7-jdk17-alpine AS builder
+WORKDIR /app
+COPY . .
+RUN ./gradlew clean build -x test
+
+# ---- Run stage ----
+FROM eclipse-temurin:17-jre-alpine
+WORKDIR /app
+COPY --from=builder /app/build/libs/*-SNAPSHOT.jar app.jar
+
+ENV JAVA_OPTS="-XX:+UseContainerSupport -Xms256m -Xmx512m"
+EXPOSE 80
+ENTRYPOINT ["sh","-c","java $JAVA_OPTS -jar app.jar --server.address=0.0.0.0 --server.port=80"]

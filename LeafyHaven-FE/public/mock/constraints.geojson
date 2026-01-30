@@ -1,0 +1,21 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": { "name": "Block A", "level": "high", "score": 0.9 },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [[[144.9605,-37.8139],[144.9620,-37.8139],[144.9620,-37.8129],[144.9605,-37.8129],[144.9605,-37.8139]]]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": { "name": "Block D", "level": "low", "score": 0.25 },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [[[144.9603,-37.8164],[144.9617,-37.8164],[144.9617,-37.8154],[144.9603,-37.8154],[144.9603,-37.8164]]]
+        }
+      }
+    ]
+  }

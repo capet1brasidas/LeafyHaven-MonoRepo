@@ -1,0 +1,8 @@
+# Core dependencies for Data Cleaning and Transformation
+pandas>=2.0.0
+numpy>=1.25.0
+dbfread>=2.0.7
+shapely>=2.0.0
+
+# Environment tools
+jupyter>=1.0.0

@@ -1,0 +1,35 @@
+# ============================================================
+# 🌿 Green Haven AI — Rooftop Greening Environment (GPU)
+# ============================================================
+
+# Core scientific stack
+numpy==2.2.1
+scipy==1.14.1
+pandas==2.2.2
+pillow==11.0.0
+matplotlib==3.9.2
+
+# Computer vision + deep learning
+opencv-python-headless==4.12.0.88
+timm==0.9.12
+ultralytics>=8.2.78       # includes FastSAM support
+
+# Diffusion + Hugging Face ecosystem
+diffusers==0.31.0
+transformers==4.45.2
+tokenizers==0.20.1
+accelerate==0.34.2
+huggingface-hub>=0.25.2,<0.34.0
+safetensors>=0.4.5
+hf-transfer>=0.1.6        # optional fast cache download
+
+# Web API server
+fastapi==0.115.*
+uvicorn[standard]==0.30.*
+
+# PyTorch (GPU version with CUDA 12.4)
+# ✅ Use the official PyTorch CUDA index URL
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+torchaudio==2.6.0+cu124
+-f https://download.pytorch.org/whl/cu124
